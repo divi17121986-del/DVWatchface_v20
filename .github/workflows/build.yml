@@ -11,12 +11,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Unpack ZIP archive
-        run: |
-          # Распаковка конкретного архива (укажите ваше имя файла):
-          unzip -o project.zip -d .
-          
-          # Или, если нужно распаковать любой первый найденный .zip в корне репозитория:
-          # unzip -o *.zip -d .
+        run: unzip -o DVWatchface_v20.zip -d .
 
       - uses: actions/setup-java@v4
         with:
